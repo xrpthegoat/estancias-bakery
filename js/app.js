@@ -251,7 +251,10 @@ function renderReel(){
   const cakes = GALLERY.filter(it => it.f !== 'shop');
   const half = Math.ceil(cakes.length / 2);
   const build = list => list.concat(list).map(it =>
-    `<figure class="reel__c" data-f="${it.f}"><img src="img/gallery/${it.f}.webp" alt="${it[LANG]}" loading="lazy" decoding="async" width="480" height="640"></figure>`
+    // eager, NOT lazy: the reel moves by CSS animation, and lazy-loading never
+    // re-evaluates on animation frames — cards would scroll in still empty.
+    // The duplicated set reuses the same URLs, so it costs no extra requests.
+    `<figure class="reel__c" data-f="${it.f}"><img src="img/gallery/${it.f}.webp" alt="${it[LANG]}" loading="eager" decoding="async" width="480" height="640"></figure>`
   ).join('');
   a.innerHTML = build(cakes.slice(0, half));
   b.innerHTML = build(cakes.slice(half));
