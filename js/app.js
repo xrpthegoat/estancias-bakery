@@ -43,10 +43,12 @@ const I18N = {
 es:{
  'skip':'Ir a pedir tu pastel','brand.sub':'Bakery · Bridgeport',
  'nav.gallery':'Galería','nav.how':'Cómo funciona','nav.services':'Para tu evento','nav.visit':'Visítanos','nav.cta':'Diseña tu pastel',
- 'hero.eyebrow':'Panadería & pastelería familiar · Bridgeport, CT','hero.h1a':'Pasteles','hero.h1b':'para todo evento',
- 'hero.lead':'Cuéntanos qué estás celebrando y te enviamos la cotización directo a tu teléfono. Sin formularios largos, sin esperar días — un mensaje y listo.',
- 'hero.cta1':'Diseña tu pastel →','hero.cta2':'Ver nuestro trabajo','hero.badge':'Trabajo real, hecho aquí',
- 'trust.1b':'Hecho a mano','trust.1s':'Cada pastel, desde cero','trust.2b':'Respuesta por texto','trust.2s':'Normalmente el mismo día','trust.3b':'Cualquier tema','trust.3s':'Tú lo imaginas, lo horneamos',
+ 'rib.1':'Pasteles personalizados','rib.2':'Hecho a mano en Bridgeport','rib.3':'Ordena por mensaje de texto','rib.4':'Quinceañeras · Bodas · Infantiles','rib.5':'Pan fresco todos los días',
+ 'hero.eyebrow':'Panadería familiar · Bridgeport, CT','hero.h1a':'Un pastel para','hero.h1b':'cada celebración',
+ 'hero.lead':'Cuéntanos qué estás celebrando y la cotización llega directo a tu teléfono. Sin formularios largos, sin esperar días — un mensaje y listo.',
+ 'hero.cta1':'Diseña tu pastel →','hero.cta2':'Ver nuestro trabajo','hero.micro':'Normalmente respondemos el mismo día ·',
+ 'tr.1b':'Desde cero','tr.1s':'Cada pastel, hecho a mano','tr.2b':'Por texto','tr.2s':'Sin apps, sin formularios',
+ 'tr.3b':'Cualquier tema','tr.3s':'Tú lo imaginas, lo horneamos','tr.4b':'Español e inglés','tr.4s':'Como te sientas cómoda',
  'how.eyebrow':'Así de fácil','how.h2':'Tres pasos y tu pastel está en camino',
  'how.s1h':'Diseña tu pastel','how.s1p':'Elige la ocasión, la fecha, cuántas personas y el tema. Toma menos de un minuto.',
  'how.s2h':'Llega a su teléfono','how.s2p':'Tu pedido se convierte en un mensaje de texto listo para enviar. Un toque y lo recibimos.',
@@ -72,7 +74,7 @@ es:{
  'svc.6h':'Pan del día','svc.6p':'Pan fresco horneado desde temprano. Pasa por la mañana y huele la diferencia.',
  'vis.eyebrow':'Visítanos','vis.h2':'Estamos en Evergreen St','vis.p':'Somos una panadería familiar en Bridgeport. Pasa a ver los modelos en persona, prueba el pan del día, y platicamos tu pastel sin compromiso.',
  'vis.hours':'Horario','vis.cta':'Diseña tu pastel','vis.dir':'Cómo llegar',
- 'faq.h2':'Preguntas frecuentes',
+ 'faq.eyebrow':'Antes de pedir','faq.h2':'Preguntas frecuentes',
  'faq.q1':'¿Con cuánta anticipación debo pedir?','faq.a1':'Para pasteles personalizados pedimos de 3 a 5 días. Para varios pisos, bodas y quinceañeras, una o dos semanas. ¿Es para mañana? Escríbenos igual — muchas veces sí se puede.',
  'faq.q2':'¿Cuánto cuesta un pastel?','faq.a2':'Depende del tamaño y del diseño. Por eso preferimos verlo contigo: manda tu mensaje con la ocasión y cuántas personas, y te damos el precio exacto el mismo día.',
  'faq.q3':'¿Hacen entregas?','faq.a3':'La mayoría de los pedidos se recogen en la tienda. Para eventos grandes pregúntanos por entrega en tu mensaje y lo coordinamos.',
@@ -88,10 +90,12 @@ es:{
 en:{
  'skip':'Skip to ordering','brand.sub':'Bakery · Bridgeport',
  'nav.gallery':'Gallery','nav.how':'How it works','nav.services':'For your event','nav.visit':'Visit us','nav.cta':'Design your cake',
- 'hero.eyebrow':'Family bakery & cake shop · Bridgeport, CT','hero.h1a':'Cakes','hero.h1b':'for every celebration',
+ 'rib.1':'Custom celebration cakes','rib.2':'Handmade in Bridgeport','rib.3':'Order by text message','rib.4':'Quinceañeras · Weddings · Kids','rib.5':'Fresh bread every day',
+ 'hero.eyebrow':'Family bakery · Bridgeport, CT','hero.h1a':'A cake for','hero.h1b':'every celebration',
  'hero.lead':'Tell us what you’re celebrating and your quote comes straight to your phone. No long forms, no waiting days — one text and you’re done.',
- 'hero.cta1':'Design your cake →','hero.cta2':'See our work','hero.badge':'Real cakes, made here',
- 'trust.1b':'Made by hand','trust.1s':'Every cake, from scratch','trust.2b':'We reply by text','trust.2s':'Usually the same day','trust.3b':'Any theme','trust.3s':'You imagine it, we bake it',
+ 'hero.cta1':'Design your cake →','hero.cta2':'See our work','hero.micro':'We usually reply the same day ·',
+ 'tr.1b':'From scratch','tr.1s':'Every cake, made by hand','tr.2b':'Just text','tr.2s':'No apps, no forms',
+ 'tr.3b':'Any theme','tr.3s':'You imagine it, we bake it','tr.4b':'Español & English','tr.4s':'Whichever you prefer',
  'how.eyebrow':'It’s this easy','how.h2':'Three steps and your cake is on its way',
  'how.s1h':'Design your cake','how.s1p':'Pick the occasion, the date, how many people and the theme. Takes under a minute.',
  'how.s2h':'It lands on her phone','how.s2p':'Your order becomes a text message, already written. One tap and we have it.',
@@ -117,7 +121,7 @@ en:{
  'svc.6h':'Fresh daily bread','svc.6p':'Baked from early morning. Come by in the morning and smell the difference.',
  'vis.eyebrow':'Visit us','vis.h2':'We’re on Evergreen St','vis.p':'We’re a family bakery in Bridgeport. Come see the designs in person, try the bread of the day, and talk through your cake — no pressure.',
  'vis.hours':'Hours','vis.cta':'Design your cake','vis.dir':'Get directions',
- 'faq.h2':'Common questions',
+ 'faq.eyebrow':'Before you order','faq.h2':'Common questions',
  'faq.q1':'How far ahead should I order?','faq.a1':'For custom cakes we ask for 3 to 5 days. For multi-tier, weddings and quinceañeras, one to two weeks. Need it tomorrow? Message us anyway — often we can.',
  'faq.q2':'How much does a cake cost?','faq.a2':'It depends on size and design. That’s why we’d rather work it out with you: send your message with the occasion and headcount, and we’ll give you the exact price the same day.',
  'faq.q3':'Do you deliver?','faq.a3':'Most orders are picked up at the shop. For larger events, ask about delivery in your message and we’ll work it out.',
@@ -164,6 +168,7 @@ function setLang(l, save=true){
   $$('.lang__btn').forEach(b => b.classList.toggle('is-on', b.dataset.lang === LANG));
 
   renderGallery(currentFilter);
+  renderReel();
   renderHours();
   renderStatus();
   updateProgress();
@@ -238,6 +243,20 @@ function renderGallery(filter='all'){
       <span class="card__cap">${it[LANG]}</span>
     </button>`;
   }).join('');
+}
+
+/* hero marquee — two counter-scrolling rows of her real cakes.
+   Each track holds the set twice so the -50% keyframe loops seamlessly. */
+function renderReel(){
+  const a = $('#reelA'), b = $('#reelB');
+  if (!a || !b) return;
+  const cakes = GALLERY.filter(it => it.f !== 'shop');
+  const half = Math.ceil(cakes.length / 2);
+  const build = list => list.concat(list).map(it =>
+    `<figure class="reel__c" data-f="${it.f}"><img src="img/gallery/${it.f}.webp" alt="${it[LANG]}" loading="lazy" decoding="async" width="480" height="640"></figure>`
+  ).join('');
+  a.innerHTML = build(cakes.slice(0, half));
+  b.innerHTML = build(cakes.slice(half));
 }
 
 /* lightbox */
@@ -395,6 +414,19 @@ document.addEventListener('DOMContentLoaded', () => {
   $('#grid').addEventListener('click', e => {
     const card = e.target.closest('.card');
     if (card) lbShow(+card.dataset.i);
+  });
+  // reel photos open the lightbox too — reset the filter so prev/next walks everything
+  $('.reel').addEventListener('click', e => {
+    const c = e.target.closest('.reel__c');
+    if (!c) return;
+    currentFilter = 'all';
+    $$('.chip').forEach(x => {
+      const on = x.dataset.filter === 'all';
+      x.classList.toggle('is-on', on);
+      x.setAttribute('aria-selected', String(on));
+    });
+    renderGallery('all');
+    lbShow(GALLERY.findIndex(it => it.f === c.dataset.f));
   });
 
   // lightbox

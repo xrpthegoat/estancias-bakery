@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Estancia's Bakery — Pasteles personalizados en Bridgeport, CT | Custom Cakes</title>
 <meta name="description" content="Pasteles personalizados para cumpleaños, quinceañeras, baby showers y bodas en Bridgeport, CT. Custom cakes made to order. Diseña tu pastel y recibe tu cotización por mensaje de texto. 92 Evergreen St · (203) 726-7730.">
-<meta name="theme-color" content="#14100D">
+<meta name="theme-color" content="#FFF8F0">
 <link rel="canonical" href="https://xrpthegoat.github.io/estancias-bakery/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="img/icon-180.png">
@@ -21,12 +21,28 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <a class="skip" href="#ordenar" data-i18n="skip">Ir a pedir tu pastel</a>
+
+<!-- ═══ SCROLLING RIBBON ═══ -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon__track">
+    <div class="ribbon__set">
+      <span data-i18n="rib.1">Pasteles personalizados</span><span data-i18n="rib.2">Hecho a mano en Bridgeport</span>
+      <span data-i18n="rib.3">Ordena por mensaje de texto</span><span data-i18n="rib.4">Quinceañeras · Bodas · Infantiles</span>
+      <span data-i18n="rib.5">Pan fresco todos los días</span>
+    </div>
+    <div class="ribbon__set">
+      <span data-i18n="rib.1">Pasteles personalizados</span><span data-i18n="rib.2">Hecho a mano en Bridgeport</span>
+      <span data-i18n="rib.3">Ordena por mensaje de texto</span><span data-i18n="rib.4">Quinceañeras · Bodas · Infantiles</span>
+      <span data-i18n="rib.5">Pan fresco todos los días</span>
+    </div>
+  </div>
+</div>
 
 <!-- ═══ UTILITY BAR ═══ -->
 <div class="util">
@@ -45,7 +61,7 @@
 <header class="nav" id="nav">
   <div class="wrap nav__in">
     <a class="brand" href="#top">
-      <span class="brand__mark">E</span>
+      <img class="brand__mark" src="img/brand/logo-192.png" alt="Estancia's Bakery" width="192" height="165" decoding="async">
       <span class="brand__txt"><b>Estancia's</b><i data-i18n="brand.sub">Bakery · Bridgeport</i></span>
     </a>
     <nav class="nav__links" aria-label="Principal">
@@ -54,51 +70,71 @@
       <a href="#servicios" data-i18n="nav.services">Para tu evento</a>
       <a href="#visitanos" data-i18n="nav.visit">Visítanos</a>
     </nav>
-    <a class="btn btn--gold nav__cta" href="#ordenar" data-i18n="nav.cta">Diseña tu pastel</a>
+    <a class="btn btn--pink nav__cta" href="#ordenar" data-i18n="nav.cta">Diseña tu pastel</a>
   </div>
 </header>
 
-<!-- ═══ HERO ═══ -->
 <main id="top">
+<!-- ═══ HERO ═══ -->
 <section class="hero">
-  <div class="hero__glow" aria-hidden="true"></div>
-  <div class="hero__grain" aria-hidden="true"></div>
+  <div class="hero__mesh" aria-hidden="true"></div>
   <div class="wrap hero__in">
-    <div class="hero__copy">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Panadería &amp; pastelería familiar · Bridgeport, CT</p>
-      <h1 class="hero__h1">
-        <span data-i18n="hero.h1a">Pasteles</span>
-        <em data-i18n="hero.h1b">para todo evento</em>
-      </h1>
-      <p class="hero__lead" data-i18n="hero.lead">Cuéntanos qué estás celebrando y te enviamos la cotización directo a tu teléfono. Sin formularios largos, sin esperar días — un mensaje y listo.</p>
-      <div class="hero__cta">
-        <a class="btn btn--gold btn--lg" href="#ordenar" data-i18n="hero.cta1">Diseña tu pastel →</a>
-        <a class="btn btn--ghost btn--lg" href="#galeria" data-i18n="hero.cta2">Ver nuestro trabajo</a>
-      </div>
-      <ul class="trust">
-        <li><b data-i18n="trust.1b">Hecho a mano</b><span data-i18n="trust.1s">Cada pastel, desde cero</span></li>
-        <li><b data-i18n="trust.2b">Respuesta por texto</b><span data-i18n="trust.2s">Normalmente el mismo día</span></li>
-        <li><b data-i18n="trust.3b">Cualquier tema</b><span data-i18n="trust.3s">Tú lo imaginas, lo horneamos</span></li>
-      </ul>
+    <p class="eyebrow eyebrow--c" data-i18n="hero.eyebrow">Panadería familiar · Bridgeport, CT</p>
+    <h1 class="hero__h1">
+      <span data-i18n="hero.h1a">Un pastel para</span>
+      <span class="hl">
+        <em data-i18n="hero.h1b">cada celebración</em>
+        <svg class="hl__u" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9.5c52-6.2 104-7.4 156-4.1s79 5.4 141 1.6" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>
+      </span>
+    </h1>
+    <p class="hero__lead" data-i18n="hero.lead">Cuéntanos qué estás celebrando y la cotización llega directo a tu teléfono. Sin formularios largos, sin esperar días — un mensaje y listo.</p>
+    <div class="hero__cta">
+      <a class="btn btn--pink btn--lg" href="#ordenar" data-i18n="hero.cta1">Diseña tu pastel →</a>
+      <a class="btn btn--out btn--lg" href="#galeria" data-i18n="hero.cta2">Ver nuestro trabajo</a>
     </div>
+    <p class="hero__micro">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+      <span data-i18n="hero.micro">Normalmente respondemos el mismo día ·</span> <b>(203) 726-7730</b>
+    </p>
+  </div>
 
-    <div class="hero__stack" aria-hidden="true">
-      <figure class="hs hs--a"><img src="img/gallery/cake-crown-tiers.webp" alt="" width="480" height="640" fetchpriority="high" decoding="async"></figure>
-      <figure class="hs hs--b"><img src="img/gallery/cake-50th.webp" alt="" width="530" height="640" fetchpriority="high" decoding="async"></figure>
-      <figure class="hs hs--c"><img src="img/gallery/cake-frozen.webp" alt="" width="512" height="640" loading="lazy" decoding="async"></figure>
-      <div class="hs__badge"><b>@estanciasbakery</b><span data-i18n="hero.badge">Trabajo real, hecho aquí</span></div>
+  <!-- her real cakes, two counter-scrolling rows -->
+  <div class="reel" aria-hidden="true">
+    <div class="reel__row"><div class="reel__track" id="reelA"></div></div>
+    <div class="reel__row reel__row--b"><div class="reel__track" id="reelB"></div></div>
+  </div>
+</section>
+
+<!-- ═══ TRUST STRIP ═══ -->
+<section class="trust">
+  <div class="wrap trust__grid">
+    <div class="trust__i">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3M8 5V3M16 5V3M4 10h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9zM4 10a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3M4 15c2 0 2-1.5 4-1.5S10 15 12 15s2-1.5 4-1.5S18 15 20 15"/></svg>
+      <b data-i18n="tr.1b">Desde cero</b><span data-i18n="tr.1s">Cada pastel, hecho a mano</span>
+    </div>
+    <div class="trust__i">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/><path d="M8 9h8M8 13h5"/></svg>
+      <b data-i18n="tr.2b">Por texto</b><span data-i18n="tr.2s">Sin apps, sin formularios</span>
+    </div>
+    <div class="trust__i">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.4 5.5 6 .5-4.5 4 1.3 5.9L12 15.8 6.8 18.9l1.3-5.9-4.5-4 6-.5L12 3z"/></svg>
+      <b data-i18n="tr.3b">Cualquier tema</b><span data-i18n="tr.3s">Tú lo imaginas, lo horneamos</span>
+    </div>
+    <div class="trust__i">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg>
+      <b data-i18n="tr.4b">Español e inglés</b><span data-i18n="tr.4s">Como te sientas cómoda</span>
     </div>
   </div>
 </section>
 
-<!-- ═══ HOW IT WORKS ═══ -->
+<!-- ═══ HOW ═══ -->
 <section class="how" id="como">
   <div class="wrap">
     <p class="eyebrow eyebrow--c" data-i18n="how.eyebrow">Así de fácil</p>
     <h2 class="h2 h2--c" data-i18n="how.h2">Tres pasos y tu pastel está en camino</h2>
     <ol class="steps">
       <li><span class="steps__n">1</span><h3 data-i18n="how.s1h">Diseña tu pastel</h3><p data-i18n="how.s1p">Elige la ocasión, la fecha, cuántas personas y el tema. Toma menos de un minuto.</p></li>
-      <li><span class="steps__n">2</span><h3 data-i18n="how.s2h">Llega a su teléfono</h3><p data-i18n="how.s2p">Tu pedido se convierte en un mensaje de texto listo para enviar. Un toque y lo recibimos.</p></li>
+      <li><span class="steps__n">2</span><h3 data-i18n="how.s2h">Llega a su teléfono</h3><p data-i18n="how.s2p">Tu pedido se convierte en un mensaje listo para enviar. Un toque y lo recibimos.</p></li>
       <li><span class="steps__n">3</span><h3 data-i18n="how.s3h">Confirmamos y horneamos</h3><p data-i18n="how.s3p">Te respondemos con el precio y la hora de recogida. Tú solo llegas por tu pastel.</p></li>
     </ol>
   </div>
@@ -130,10 +166,9 @@
 
 <!-- ═══ THE ORDER ENGINE ═══ -->
 <section class="order" id="ordenar">
-  <div class="order__glow" aria-hidden="true"></div>
   <div class="wrap order__in">
     <div class="order__head">
-      <p class="eyebrow" data-i18n="ord.eyebrow">Diseña tu pastel</p>
+      <p class="eyebrow eyebrow--c" data-i18n="ord.eyebrow">Diseña tu pastel</p>
       <h2 class="h2" data-i18n="ord.h2">Cuéntanos qué celebras</h2>
       <p class="order__sub" data-i18n="ord.sub">Cada respuesta arma tu mensaje. Al final lo envías con un toque — llega directo al teléfono de la pastelería.</p>
     </div>
@@ -146,12 +181,24 @@
         <fieldset class="step is-on" data-step="1">
           <legend class="step__q" data-i18n="q1">¿Qué estás celebrando?</legend>
           <div class="opts opts--grid" data-field="occasion">
-            <button type="button" class="opt" data-val="Cumpleaños"><span class="opt__e">🎂</span><b data-i18n="o.bday">Cumpleaños</b></button>
-            <button type="button" class="opt" data-val="Cumpleaños infantil"><span class="opt__e">🧒</span><b data-i18n="o.kids">Infantil</b></button>
-            <button type="button" class="opt" data-val="Quinceañera"><span class="opt__e">👑</span><b data-i18n="o.xv">Quinceañera</b></button>
-            <button type="button" class="opt" data-val="Baby shower"><span class="opt__e">🍼</span><b data-i18n="o.baby">Baby shower</b></button>
-            <button type="button" class="opt" data-val="Boda"><span class="opt__e">💍</span><b data-i18n="o.wed">Boda</b></button>
-            <button type="button" class="opt" data-val="Otro evento"><span class="opt__e">✨</span><b data-i18n="o.other">Otro</b></button>
+            <button type="button" class="opt" data-val="Cumpleaños">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3M4 10h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9zM4 10a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3M4 15c2 0 2-1.5 4-1.5S10 15 12 15s2-1.5 4-1.5S18 15 20 15"/></svg>
+              <b data-i18n="o.bday">Cumpleaños</b></button>
+            <button type="button" class="opt" data-val="Cumpleaños infantil">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12v10M12 22c-3 0-5-2-5-5M12 22c3 0 5-2 5-5"/></svg>
+              <b data-i18n="o.kids">Infantil</b></button>
+            <button type="button" class="opt" data-val="Quinceañera">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 18 1.5-11L9 12l3-7 3 7 4.5-5L21 18H3zM3 21h18"/></svg>
+              <b data-i18n="o.xv">Quinceañera</b></button>
+            <button type="button" class="opt" data-val="Baby shower">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v3h-4zM9 8h6v11a3 3 0 0 1-3 3 3 3 0 0 1-3-3V8zM9 8a3 3 0 0 1 6 0M11 12h2M11 16h2"/></svg>
+              <b data-i18n="o.baby">Baby shower</b></button>
+            <button type="button" class="opt" data-val="Boda">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="6"/><path d="m9 6 3-4 3 4M9 6h6l-3 3-3-3z"/></svg>
+              <b data-i18n="o.wed">Boda</b></button>
+            <button type="button" class="opt" data-val="Otro evento">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2 5.5 5.5 2-5.5 2-2 5.5-2-5.5L4.5 10.5 10 8.5 12 3zM19 15l.9 2.4 2.1.6-2.1 .9-.9 2.1-.9-2.1-2.1-.9 2.1-.6.9-2.4z"/></svg>
+              <b data-i18n="o.other">Otro</b></button>
           </div>
         </fieldset>
 
@@ -159,7 +206,7 @@
         <fieldset class="step" data-step="2">
           <legend class="step__q" data-i18n="q2">¿Para qué día lo necesitas?</legend>
           <input type="date" id="when" class="field" data-field="date">
-          <p class="rush" id="rush" hidden data-i18n="rush">⚡ Es muy pronto — puede que sí podamos. Envía el mensaje y te confirmamos rápido, o llámanos.</p>
+          <p class="rush" id="rush" hidden data-i18n="rush">Es muy pronto — puede que sí podamos. Envía el mensaje y te confirmamos rápido, o llámanos.</p>
           <p class="hint" data-i18n="h2hint">Con 3–5 días de anticipación conseguimos cualquier diseño.</p>
         </fieldset>
 
@@ -208,41 +255,56 @@
         <fieldset class="step step--send" data-step="7">
           <legend class="step__q" data-i18n="q7">Tu mensaje está listo</legend>
           <div class="phone">
-            <div class="phone__top"><span data-i18n="phone.to">Para</span> <b>Estancia's Bakery</b></div>
+            <div class="phone__top">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+              <span data-i18n="phone.to">Para</span> <b>Estancia's Bakery</b>
+            </div>
             <div class="phone__body"><p class="bubble" id="preview"></p></div>
           </div>
           <div class="send">
-            <a class="btn btn--gold btn--lg btn--full" id="sendSms" href="#"><span data-i18n="send.sms">Enviar por mensaje de texto</span></a>
+            <a class="btn btn--pink btn--lg btn--full" id="sendSms" href="#"><span data-i18n="send.sms">Enviar por mensaje de texto</span></a>
             <a class="btn btn--wa btn--full" id="sendWa" href="#" target="_blank" rel="noopener"><span data-i18n="send.wa">Enviar por WhatsApp</span></a>
             <div class="send__row">
-              <a class="btn btn--ghost" id="sendCall" href="tel:+12037267730"><span data-i18n="send.call">Llamar</span></a>
-              <button type="button" class="btn btn--ghost" id="copyBtn"><span data-i18n="send.copy">Copiar mensaje</span></button>
+              <a class="btn btn--out" id="sendCall" href="tel:+12037267730"><span data-i18n="send.call">Llamar</span></a>
+              <button type="button" class="btn btn--out" id="copyBtn"><span data-i18n="send.copy">Copiar mensaje</span></button>
             </div>
             <p class="send__note" data-i18n="send.note">Se abrirá tu app de mensajes con todo ya escrito. Solo presiona enviar.</p>
           </div>
         </fieldset>
 
         <div class="wiz__nav">
-          <button type="button" class="btn btn--ghost" id="back" data-i18n="wiz.back">← Atrás</button>
-          <button type="button" class="btn btn--gold" id="next" data-i18n="wiz.next">Siguiente →</button>
+          <button type="button" class="btn btn--out" id="back" data-i18n="wiz.back">← Atrás</button>
+          <button type="button" class="btn btn--pink" id="next" data-i18n="wiz.next">Siguiente →</button>
         </div>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ═══ SERVICES ═══ -->
+<!-- ═══ SERVICES (bento) ═══ -->
 <section class="svc" id="servicios">
   <div class="wrap">
     <p class="eyebrow eyebrow--c" data-i18n="svc.eyebrow">Para tu evento</p>
     <h2 class="h2 h2--c" data-i18n="svc.h2">Lo que horneamos</h2>
     <div class="svc__grid">
-      <article class="svc__c"><h3 data-i18n="svc.1h">Pasteles infantiles</h3><p data-i18n="svc.1p">Personajes, colores y el nombre de tu peque. Frozen, Dragon Ball, fútbol, lo que pidan.</p></article>
-      <article class="svc__c"><h3 data-i18n="svc.2h">Quinceañeras &amp; bodas</h3><p data-i18n="svc.2p">Varios pisos, corona, flores y detalles en dorado o plata. Para el día que no se olvida.</p></article>
-      <article class="svc__c"><h3 data-i18n="svc.3h">Baby showers</h3><p data-i18n="svc.3p">Suaves, tiernos y en el color del tema. Con el nombre del bebé si ya lo tienen.</p></article>
-      <article class="svc__c"><h3 data-i18n="svc.4h">Pasteles temáticos</h3><p data-i18n="svc.4p">De tu equipo, tu marca favorita o esa broma que solo entiende la familia. Nos encantan.</p></article>
-      <article class="svc__c"><h3 data-i18n="svc.5h">Porciones &amp; postres</h3><p data-i18n="svc.5p">Flan, postres individuales y porciones listas para llevar todos los días.</p></article>
-      <article class="svc__c"><h3 data-i18n="svc.6h">Pan del día</h3><p data-i18n="svc.6p">Pan fresco horneado desde temprano. Pasa por la mañana y huele la diferencia.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12v10M12 22c-3 0-5-2-5-5M12 22c3 0 5-2 5-5"/></svg>
+        <h3 data-i18n="svc.1h">Pasteles infantiles</h3><p data-i18n="svc.1p">Personajes, colores y el nombre de tu peque. Frozen, Dragon Ball, fútbol, lo que pidan.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 18 1.5-11L9 12l3-7 3 7 4.5-5L21 18H3zM3 21h18"/></svg>
+        <h3 data-i18n="svc.2h">Quinceañeras &amp; bodas</h3><p data-i18n="svc.2p">Varios pisos, corona, flores y detalles en dorado o plata. Para el día que no se olvida.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v3h-4zM9 8h6v11a3 3 0 0 1-3 3 3 3 0 0 1-3-3V8zM9 8a3 3 0 0 1 6 0"/></svg>
+        <h3 data-i18n="svc.3h">Baby showers</h3><p data-i18n="svc.3p">Suaves, tiernos y en el color del tema. Con el nombre del bebé si ya lo tienen.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2 5.5 5.5 2-5.5 2-2 5.5-2-5.5L4.5 10.5 10 8.5 12 3z"/></svg>
+        <h3 data-i18n="svc.4h">Pasteles temáticos</h3><p data-i18n="svc.4p">De tu equipo, tu marca favorita o esa broma que solo entiende la familia. Nos encantan.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M5 11V8a7 7 0 0 1 14 0v3M3 15h18M4 19h16"/></svg>
+        <h3 data-i18n="svc.5h">Porciones &amp; postres</h3><p data-i18n="svc.5p">Flan, postres individuales y porciones listas para llevar todos los días.</p></article>
+      <article class="svc__c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 4 0 0 1 16 0v4a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-4zM8 12v6M12 12v6M16 12v6"/></svg>
+        <h3 data-i18n="svc.6h">Pan del día</h3><p data-i18n="svc.6p">Pan fresco horneado desde temprano. Pasa por la mañana y huele la diferencia.</p></article>
     </div>
   </div>
 </section>
@@ -258,13 +320,13 @@
       <h2 class="h2" data-i18n="vis.h2">Estamos en Evergreen St</h2>
       <p data-i18n="vis.p">Somos una panadería familiar en Bridgeport. Pasa a ver los modelos en persona, prueba el pan del día, y platicamos tu pastel sin compromiso.</p>
       <address class="addr">
-        <a href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener">92 Evergreen St<br>Bridgeport, CT 06606</a>
+        <a href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener">92 Evergreen St · Bridgeport, CT 06606</a>
         <a class="addr__tel" href="tel:+12037267730">(203) 726-7730</a>
       </address>
       <table class="hours" id="hours"><caption data-i18n="vis.hours">Horario</caption><tbody></tbody></table>
       <div class="visit__cta">
-        <a class="btn btn--gold" href="#ordenar" data-i18n="vis.cta">Diseña tu pastel</a>
-        <a class="btn btn--ghost" href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener" data-i18n="vis.dir">Cómo llegar</a>
+        <a class="btn btn--pink" href="#ordenar" data-i18n="vis.cta">Diseña tu pastel</a>
+        <a class="btn btn--out" href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener" data-i18n="vis.dir">Cómo llegar</a>
       </div>
     </div>
   </div>
@@ -273,6 +335,7 @@
 <!-- ═══ FAQ ═══ -->
 <section class="faq">
   <div class="wrap faq__in">
+    <p class="eyebrow eyebrow--c" data-i18n="faq.eyebrow">Antes de pedir</p>
     <h2 class="h2 h2--c" data-i18n="faq.h2">Preguntas frecuentes</h2>
     <div class="acc" id="acc">
       <details><summary data-i18n="faq.q1">¿Con cuánta anticipación debo pedir?</summary><p data-i18n="faq.a1">Para pasteles personalizados pedimos de 3 a 5 días. Para varios pisos, bodas y quinceañeras, una o dos semanas. ¿Es para mañana? Escríbenos igual — muchas veces sí se puede.</p></details>
@@ -290,7 +353,7 @@
   <div class="wrap fin__in">
     <h2 class="fin__h" data-i18n="fin.h">Que tu próxima celebración sepa a algo especial</h2>
     <p class="fin__p" data-i18n="fin.p">Un mensaje es todo lo que hace falta para empezar.</p>
-    <a class="btn btn--gold btn--lg" href="#ordenar" data-i18n="fin.cta">Diseña tu pastel →</a>
+    <a class="btn btn--cream btn--lg" href="#ordenar" data-i18n="fin.cta">Diseña tu pastel →</a>
   </div>
 </section>
 </main>
@@ -299,7 +362,7 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand brand--f" href="#top"><span class="brand__mark">E</span><span class="brand__txt"><b>Estancia's</b><i>Bakery</i></span></a>
+      <a class="brand brand--f" href="#top"><img class="brand__mark" src="img/brand/logo-192.png" alt="Estancia's Bakery" width="192" height="165" decoding="async"><span class="brand__txt"><b>Estancia's</b><i>Bakery</i></span></a>
       <p class="foot__tag" data-i18n="foot.tag">Panadería y pastelería familiar en Bridgeport, Connecticut.</p>
     </div>
     <div class="foot__col">
@@ -322,9 +385,9 @@
 
 <!-- ═══ STICKY MOBILE BAR ═══ -->
 <div class="bar" id="bar">
-  <a class="bar__b bar__b--gold" href="#ordenar"><b data-i18n="bar.order">Diseña tu pastel</b></a>
-  <a class="bar__b" href="tel:+12037267730" aria-label="Llamar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
-  <a class="bar__b" href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener" aria-label="Mapa"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+  <a class="bar__b bar__b--pink" href="#ordenar"><b data-i18n="bar.order">Diseña tu pastel</b></a>
+  <a class="bar__b" href="tel:+12037267730" aria-label="Llamar"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="bar__b" href="https://maps.google.com/?q=Estancia%27s+Bakery,+92+Evergreen+St,+Bridgeport,+CT+06606" target="_blank" rel="noopener" aria-label="Mapa"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
 </div>
 
 <!-- ═══ LIGHTBOX ═══ -->

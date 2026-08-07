@@ -64,6 +64,30 @@ GitHub Pages redeploys in about a minute.
 
 ---
 
+## Brand kit
+
+She already had a logo — the pink watercolor badge (stand mixer, whisk, a
+rolling-pin banner with "Estancia's" in script, breads below), pulled from her
+Facebook page and background-removed into `img/brand/logo.png`. The site's palette
+is sampled from it, so the page and her sign/packaging agree:
+
+| Token | Hex | Where it came from |
+|---|---|---|
+| `--cream` | `#FFF8F0` | page background — frosting, bakery-box paper |
+| `--ink` | `#2E1B1B` | warm cocoa, body text (never a background) |
+| `--pink-cta` | `#D42457` | buttons; deep enough to pass 4.5:1 with white |
+| `--blush` | `#FBDCE6` | sampled from her logo's watercolor wash |
+| `--pink-soft` | `#F9B2C8` | her mid pink |
+| `--plum` | `#54193F` | deep sections + footer |
+| `--butter` | `#FFC24B` | accent, the hand-drawn underline |
+
+Type is **Fraunces** (display — warm, soft serif built for food) + **Plus Jakarta
+Sans** (body). The deliberate rule: the canvas stays light and warm so *her cakes*
+supply the color. A purple quinceañera tier, a hot-pink Barbie cake and an ice-blue
+Frozen cake all have to look good on the same page, which a dark background kills.
+
+Every contrast pair was measured in-browser and passes WCAG AA.
+
 ## Photos
 
 All cake photos are her own, saved from
@@ -72,7 +96,7 @@ Nothing on this site is AI-generated or stock. The shop photo is cropped from on
 of her reels to remove the caption overlay.
 
 Source files are kept in `img/real/` (originals) — `img/gallery/` holds the
-optimized webp versions the site actually loads.
+optimized webp versions the site actually loads, and `img/brand/` holds the logo.
 
 ---
 
