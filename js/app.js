@@ -43,7 +43,6 @@ const I18N = {
 es:{
  'skip':'Ir a pedir tu pastel','brand.sub':'Bakery · Bridgeport',
  'nav.gallery':'Galería','nav.how':'Cómo funciona','nav.services':'Para tu evento','nav.visit':'Visítanos','nav.cta':'Diseña tu pastel',
- 'rib.1':'Pasteles personalizados','rib.2':'Hecho a mano en Bridgeport','rib.3':'Ordena por mensaje de texto','rib.4':'Quinceañeras · Bodas · Infantiles','rib.5':'Pan fresco todos los días',
  'hero.eyebrow':'Panadería familiar · Bridgeport, CT','hero.h1a':'Un pastel para','hero.h1b':'cada celebración',
  'hero.lead':'Cuéntanos qué estás celebrando y la cotización llega directo a tu teléfono. Sin formularios largos, sin esperar días — un mensaje y listo.',
  'hero.cta1':'Diseña tu pastel →','hero.cta2':'Ver nuestro trabajo','hero.micro':'Normalmente respondemos el mismo día ·',
@@ -90,7 +89,6 @@ es:{
 en:{
  'skip':'Skip to ordering','brand.sub':'Bakery · Bridgeport',
  'nav.gallery':'Gallery','nav.how':'How it works','nav.services':'For your event','nav.visit':'Visit us','nav.cta':'Design your cake',
- 'rib.1':'Custom celebration cakes','rib.2':'Handmade in Bridgeport','rib.3':'Order by text message','rib.4':'Quinceañeras · Weddings · Kids','rib.5':'Fresh bread every day',
  'hero.eyebrow':'Family bakery · Bridgeport, CT','hero.h1a':'A cake for','hero.h1b':'every celebration',
  'hero.lead':'Tell us what you’re celebrating and your quote comes straight to your phone. No long forms, no waiting days — one text and you’re done.',
  'hero.cta1':'Design your cake →','hero.cta2':'See our work','hero.micro':'We usually reply the same day ·',

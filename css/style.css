@@ -108,17 +108,8 @@ p{margin:0}
 .btn--wa:hover{transform:translateY(-3px);box-shadow:0 16px 32px -12px rgba(37,211,102,.6)}
 .btn:active{transform:translateY(0) scale(.98)}
 
-/* ═══ TOP RIBBON — infinite scroller ═══ */
-.ribbon{background:var(--plum);color:var(--cream);overflow:hidden;padding:9px 0}
-.ribbon__track{display:flex;width:max-content;animation:roll 34s linear infinite}
-.ribbon:hover .ribbon__track{animation-play-state:paused}
+/* shared by the hero cake marquee */
 @keyframes roll{to{transform:translateX(-50%)}}
-.ribbon__set{display:flex;align-items:center;flex:none}
-.ribbon__set span{
-  display:inline-flex;align-items:center;gap:14px;padding:0 18px;
-  font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
-}
-.ribbon__set span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--butter);flex:none}
 
 /* ═══ UTILITY BAR ═══ */
 .util{background:var(--cream-2);border-bottom:1px solid var(--line);font-size:.83rem;color:var(--ink-2)}
@@ -498,7 +489,7 @@ p{margin:0}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .ribbon__track,.reel__track{animation:none!important}
+  .reel__track{animation:none!important}
   .reel__row{overflow-x:auto}
 }
-@media print{.util,.nav,.bar,.ribbon,.hero__mesh{display:none}body{background:#fff;color:#000}}
+@media print{.util,.nav,.bar,.hero__mesh{display:none}body{background:#fff;color:#000}}
